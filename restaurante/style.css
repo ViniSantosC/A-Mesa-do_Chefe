@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#titulo {
+    text-align: center;
+    color: white;
+}
+
+#subtitulo {
+    text-align: center;
+    color: white;
+}
+
+button {
+    border: none;
+    color: black;
+    background-color: rgb(243, 195, 197);
+    padding-left: 3%;
+    padding-right: 3%;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    text-align: center;
+    border-radius: 50px;
+    cursor: pointer;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-style: normal;
+}
+
+
+#inicial {
+    background-image: url("img/background1.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+#opçoes {
+    text-align: center;
+    margin-top: 15%;
+}
+
+.pizza-img {
+    width: 200px;
+    border-radius: 20px;
+}
+
+#titulo2 {
+    text-align: center;
+    color: rgb(255, 0, 0);
+}
+
+#subtitulo2 {
+    text-align: center;
+}
+
+.body-pratos {
+    background-image: url("img/background2.jpg");
+
+}
+div {
+    background: white;
+    color: brown;
+    border-radius: 20px;
+    border: 2px solid brown;
+    width: 600px;
+    margin: 40px auto 30px auto;
+    padding: 30px 20px;
+    box-shadow: 0 4px 16px rgba(255, 122, 104, 0.15);
+    text-align: center;
+}
+
+.strogonoff {
+    width: 250px;
+    border-radius: 20px;
+}
+
+.batata-frita {
+    width: 250px;
+    border-radius: 20px;
+}
+
+.sushi {
+    width: 250px;
+    border-radius: 20px;
+}
+
+.coca {
+    width: 250px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.capuccino {
+    width: 250px;
+    border-radius: 20px;
+}
+
+.pudim {
+    width: 250px;
+    border-radius: 20px;
+}
+.musse {
+    width: 250px;
+    border-radius: 20px;
+}
+.logo1 {
+    box-shadow: none;
+    background: none;
+    border: none;
+
+}
+img {
+    border-radius: 20px;
+}
+.voltar99 {
+    background-color: coral ;
+    padding: 20px;
+    .lato-regular {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    }
+}

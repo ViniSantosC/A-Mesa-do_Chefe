@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho</title>
+    <link rel="stylesheet" href="styl2.css">
+</head>
+
+<body>
+    <header>
+        <section class="conteiner0">
+            <h1>Carrinho de compras</h1>
+            <p class="total">Suas escolhas</p>
+            <button onclick="paginaCapa()" class="botao9">Fechar menu....</button> // isso é pra voltar pra capa
+        </section>
+        <button onclick="realizarPagamento()" class="botao9">Realizar Pagamento</button> // isso 
+        <button onclick="exportarCarrinhoParaExcel()" class="botao9">Exportar para Excel</button> // e isso é so complemetar
+    </header>
+    //apartir daqui é o importante
+    <main id="carrinho-lista"></main> // isso é onde vi aparecer 
+    <p id="total"></p> // e isso tambem
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script> // é pro negocio de enviar excel, ignora
+    <script src="script.js"></script> // isso muda pro nome do javascript que voce tem no seu
+</body>
+
+
+</html>
+
