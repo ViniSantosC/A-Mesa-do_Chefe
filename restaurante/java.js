@@ -15,3 +15,6 @@ function paginaBebida(){
 function voltarPagina(){
     window.location.href="index.html"
 }
+function voltarPagina(){
+    window.location.href="index.html"
+}
